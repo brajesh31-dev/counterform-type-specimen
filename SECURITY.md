@@ -1,0 +1,3 @@
+# Security
+The site is static and has no server-side processing, auth, external requests, submissions or secret-bearing configuration. Use private vulnerability reporting on the repository when enabled; provide route, browser version, steps and impact without including private text or credentials.
+The specimen is inserted using textContent, never interpreted as HTML. Numeric model values are bounded; local storage is schema-normalized and never stores entered sample text. Content generated from JSON is escaped. A restrictive meta CSP blocks connections, forms and objects; the style policy permits dynamic style assignments used by the lab. Security checks cover SVG embedded content and unsafe reference regressions. Report missing protections rather than disabling a gate.
