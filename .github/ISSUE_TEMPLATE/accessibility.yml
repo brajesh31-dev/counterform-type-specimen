@@ -1,0 +1,9 @@
+name: Accessibility observation
+description: Describe a concrete barrier
+body:
+  - type: textarea
+    id: observation
+    attributes:
+      label: Route, assistive method, viewport and observed behaviour
+    validations:
+      required: true
