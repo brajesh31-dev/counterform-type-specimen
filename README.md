@@ -2,7 +2,7 @@
 
 ![Original geometric Counterform poster](src/assets/cover.svg)
 
-**A fictional independent exhibition of the spaces inside and between letters.** Counterform is an original, static, multipage front-end template. The visual system is a high-contrast print index: ink, uncoated ivory, an acid-green registration colour, heavy rules, remarkably large display type and individually composed geometric plates. It is not a clone of a foundry or a native Framer project.
+**A fictional independent exhibition of the spaces inside and between letters.** Counterform is an original, static, multipage front-end template. The visual system is a high-contrast print index: ink, uncoated ivory, an acid-green registration colour, heavy rules, remarkably large display type and individually composed geometric plates. It is not a clone of a foundry or a native Framer project. [Live source preview](https://brajesh31-dev.github.io/counterform-type-specimen/).
 
 ## Contents
 
@@ -83,7 +83,7 @@ BROWSER=google-chrome node tools/browser-check.mjs site
 
 The first four checks run locally without a browser: deterministic builds, route and security checks, strict model checks, an actual application module in a synthetic DOM, and local HTTP byte checks. The final command requires an already installed real Chrome executable. It verifies every route at 930, 390 and 320 pixels under normal and reduced motion and exercises browser-native inputs, preset behaviour, touch and keyboard. Do not claim real-browser success on a machine without Chrome.
 
-Pinned Pages and CodeQL workflows accompany the source as deployment drafts. No registry publication or release action is configured in this candidate. The local archive builder is withheld from this source preview pending project-specific rights approval. No license grant is made here.
+At source commit `d118a9ab742291da9023e5651d47fb4bfe026ea0`, [the actual hosted Pages and browser workflow](https://github.com/brajesh31-dev/counterform-type-specimen/actions/runs/52228601874) and [CodeQL](https://github.com/brajesh31-dev/counterform-type-specimen/actions/runs/52228601929) passed. Direct live checks matched nine canonical routes, sitemap, robots, custom 404 and three runtime assets (15 total); an unknown route returned genuine HTTP 404. The visual home/lab were independently inspected, synthetic text rendered live, and the native keyboard size control changed 72→73px before reset returned 72px. All four actual security alert categories showed zero open findings. Pinned Pages and CodeQL workflows accompany the source. No registry publication or release action is configured in this candidate. The local archive builder is withheld from this source preview pending project-specific rights approval. No license grant is made here.
 
 ## Files
 
