@@ -1,0 +1,16 @@
+name: Specimen defect
+description: Report a reproducible route or interaction problem
+body:
+  - type: input
+    id: route
+    attributes:
+      label: Route and browser
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Synthetic reproduction steps and expected result
+      description: Do not include private sample text or secrets.
+    validations:
+      required: true
