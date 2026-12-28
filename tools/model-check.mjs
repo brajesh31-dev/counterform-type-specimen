@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {DEFAULT,normalize,preset} from '../src/model.mjs';
+assert.deepEqual(normalize(),DEFAULT);
+assert.deepEqual(normalize(null),DEFAULT);
+assert.deepEqual(normalize({face:'unknown',align:'other',text:17,size:'90',tracking:NaN,leading:Infinity,measure:-4}),{...DEFAULT,measure:18});
+assert.equal(normalize({size:999}).size,120);
+assert.equal(normalize({tracking:-20}).tracking,-10);
+assert.equal(normalize({leading:150.7}).leading,151);
+assert.equal(Array.from(normalize({text:'😀'.repeat(250)}).text).length,240);
+assert.equal(normalize({text:''}).text,'');
+assert.deepEqual(preset({...DEFAULT,text:'PRIVATE TEST',face:'ledger',align:'right'}),{face:'ledger',size:72,tracking:0,leading:115,measure:36,align:'right'});
+assert.equal(Object.hasOwn(preset(DEFAULT),'text'),false);
+console.log('PASS default, invalid inputs, clamp/round, Unicode limit, empty text and exact layout-only storage model.');
